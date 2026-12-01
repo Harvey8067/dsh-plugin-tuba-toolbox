@@ -1,0 +1,27 @@
+{
+  "version": "1.1.0",
+  "name": "@local/tuba-toolbox",
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale",
+    "icon.svg",
+    "reports.js",
+    "catalog.js"
+  ],
+  "exports": {
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    ".": "./index.js",
+    "./reports": "./reports.js",
+    "./reports/locale/*.json": "./locale/*.json",
+    "./reports/icon": "./icon.svg"
+  },
+  "type": "module",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "private": true
+}

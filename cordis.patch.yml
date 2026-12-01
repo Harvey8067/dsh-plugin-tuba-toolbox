@@ -1,0 +1,7 @@
+- insert:
+    - id: tuba-toolbox
+      name: '@local/tuba-toolbox'
+      config: {}
+    - id: tuba-reports
+      name: '@local/tuba-toolbox/reports'
+      config: {}
